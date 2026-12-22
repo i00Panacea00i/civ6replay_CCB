@@ -8,6 +8,14 @@
 
 ---
 
+## 下载
+
+**夸克网盘**：[https://pan.quark.cn/s/a825b39e07bf](https://pan.quark.cn/s/a825b39e07bf)
+
+下载后即可运行 `CivVIReplay.exe`（单文件绿色版，内嵌运行所需资源，无需安装）。
+
+---
+
 ## 软件展示
 
 **对局总览面板与回放界面**（`游戏` 面板 · 总览）
@@ -65,7 +73,7 @@ cmake --build build --config Release --target CivVIReplay
 
 ## 使用
 
-1. 运行 `build\Release\CivVIReplay.exe`（单文件，下载后可直接运行）。
+1. 从[夸克网盘](https://pan.quark.cn/s/a825b39e07bf)下载并运行 `CivVIReplay.exe`，或自行构建后运行 `build\Release\CivVIReplay.exe`（单文件，下载后可直接运行）。
 2. 首次启动会提示选择：
    - 文明6 游戏安装目录（Steam 库中的 `Sid Meier's Civilization VI`）；
    - BBG Mod 目录。
